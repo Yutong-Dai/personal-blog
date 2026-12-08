@@ -11,6 +11,7 @@ image:
   caption: ''
   focal_point: ''
 draft: true
+draft: true
 ---
 
 # Some useful notes

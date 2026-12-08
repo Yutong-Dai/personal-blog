@@ -12,15 +12,17 @@ output:
   blogdown::html_page:
     toc: yes
 summary: "Find terminal nodes in each tree of the built random forest that give the largest prediction. Then find paths from root to these selected terminal nodes and ensemble them to derive a decision region."
+draft: true
 ---
 
+<script src="{{< blogdown/postref >}}index_files/header-attrs/header-attrs.js"></script>
 
 <div id="TOC">
 <ul>
-<li><a href="#prepare-a-fitted-random-forest">Prepare a fitted random forest</a></li>
-<li><a href="#find-the-path-to-desired-terminal-node">Find the path to desired terminal node</a></li>
-<li><a href="#collect-paths-in-the-random-forest">Collect Paths in the random forest</a></li>
-<li><a href="#summarize-the-decison-region">Summarize the decison region</a></li>
+<li><a href="#prepare-a-fitted-random-forest" id="toc-prepare-a-fitted-random-forest">Prepare a fitted random forest</a></li>
+<li><a href="#find-the-path-to-desired-terminal-node" id="toc-find-the-path-to-desired-terminal-node">Find the path to desired terminal node</a></li>
+<li><a href="#collect-paths-in-the-random-forest" id="toc-collect-paths-in-the-random-forest">Collect Paths in the random forest</a></li>
+<li><a href="#summarize-the-decison-region" id="toc-summarize-the-decison-region">Summarize the decison region</a></li>
 </ul>
 </div>
 

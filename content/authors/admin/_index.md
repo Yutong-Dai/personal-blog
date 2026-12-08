@@ -10,18 +10,19 @@ authors:
 superuser: true
 
 # Role/position
-role: Ph.D.
+role: Senior Research Scientist
 
 # Organizations/Affiliations
 organizations:
-- name: Salesforce (Formerly with Lehigh University)
+- name: Current - Apple
+- name: Previously - Salesforce; Lehigh
 
 
 # Short bio (displayed in user profile at end of posts)
 bio: My research interests lie at the intersection of machine learning and optimization.
 
 interests:
-  - Computer Use Agents
+  - Computer-Use Agents; Self-Improving Agents
   - Multimodal Large Language Model
   - Nonsmooth Optimization with Structured Sparsity
   - Federated Learning
@@ -81,10 +82,13 @@ email: ""
 # - Visitors
 ---
 
-Yutong Dai works as the Senior Applied Scientist in Salesforce. He earned his Ph.D. degree from the [Department of Industrial and Systems Engineering](https://engineering.lehigh.edu/ise) at Lehigh University, under the supervision of Professor [Daniel P. Robinson](https://coral.ise.lehigh.edu/danielprobinson/). He also works closely with Professor [Lichao Sun](https://lichao-sun.github.io). 
+Yutong Dai works as a senior research scientist at Apple. Previosuly, he worked as a
+senior applied scientist at Salesforce. He earned his Ph.D. degree from the [Department of Industrial and Systems Engineering](https://engineering.lehigh.edu/ise) at Lehigh University, under the supervision of Professor [Daniel P. Robinson](https://coral.ise.lehigh.edu/danielprobinson/). He also works closely with Professor [Lichao Sun](https://lichao-sun.github.io). 
 
-His research interests include
-  * building and evaluating computer/browser use agents 
-  * training (multimodal) large language models 
+<!-- 
+His research topics include
+  * computer/browser use agents 
+  * multimodal large language models 
   * designing, analyzing and implementing algorithms for large scale non-convex non-smooth optimization problems arisen in machine learning and federated learning, and
   * making machine learning and deep learning algorithms secure, private, and robust.
+-->

@@ -18,12 +18,12 @@ date_format = "Jan 2006"
 #   Leave `date_end` empty if it's your current employer.
 #   Begin/end multi-line descriptions with 3 quotes `"""`.
 
-# [[experience]]
-#   title = ""
-#   company = "Salesforce"
-#   company_url = "https://www.salesforceairesearch.com"
-#   location = "Palo Alto, CA"
-#   date_start = "2025-08-01"
+[[experience]]
+  title = "Senior Research Scientist"
+  company = "Apple"
+  company_url = "https://www.apple.com"
+  location = "Sunnyvale, CA"
+  date_start = "2025-10-05"
 
 [[experience]]
   title = "Applied Scientist -> Senior Applied Scientist"
@@ -31,7 +31,7 @@ date_format = "Jan 2006"
   company_url = "https://www.salesforceairesearch.com"
   location = "Palo Alto, CA"
   date_start = "2024-01-16"
-  date_end = "2025-07-31"
+  date_end = "2026-10-02"
   # description = "Product: text to salesforce flow generation; research: on device blip3"
   
 [[experience]]

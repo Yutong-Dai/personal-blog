@@ -12,6 +12,7 @@ output:
   blogdown::html_page:
     toc: yes
 summary: "Find terminal nodes in each tree of the built random forest that give the largest prediction. Then find paths from root to these selected terminal nodes and ensemble them to derive a decision region."
+draft: true
 ---
 
 # Prepare a fitted random forest
